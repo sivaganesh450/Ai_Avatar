@@ -1,0 +1,270 @@
+.App {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Blurred background */
+.app-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f5f5f5;
+  z-index: 0;
+}
+
+/* Logo Section */
+.app-logo {
+  position: fixed;
+  top: -10px;
+  left: 15px;
+  z-index: 500;
+}
+
+.logo-image {
+  height: 120px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Curriculum Section Container - Home View */
+.curriculum-section {
+  position: fixed;
+  top: 120px;
+  left: 40px;
+  z-index: 500;
+}
+
+/* Curriculum Button */
+.curriculum-button {
+  background: #a8c8e8;
+  color: #2a3b5a;
+  border: none;
+  padding: 18px 45px;
+  border-radius: 35px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.curriculum-button:hover {
+  background: #96b8d8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Class Sidebar - Curriculum View */
+.class-sidebar {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  width: 180px;
+  height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  z-index: 500;
+}
+
+.class-button {
+  background: #6b8bb8;
+  color: white;
+  border: none;
+  padding: 0;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.class-button:hover {
+  background: #5a7aa8;
+}
+
+.class-button.active {
+  background: #4a6a98;
+  border-left: 4px solid #1a3550;
+}
+
+/* Central File Upload Section */
+.central-file-upload {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.98);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  min-width: 420px;
+  max-width: 600px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Syllabus Container - Curriculum View */
+.syllabus-container {
+  position: fixed;
+  top: 100px;
+  left: 180px;
+  width: calc(100% - 630px);
+  height: calc(100% - 100px);
+  background: white;
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: none;
+  box-shadow: none;
+}
+
+.syllabus-header {
+  padding: 20px 40px;
+  text-align: center;
+  border-bottom: 2px solid #1a3550;
+}
+
+.syllabus-header h1 {
+  color: #1a3550;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.header-line {
+  display: none;
+}
+
+.syllabus-content {
+  flex: 1;
+  overflow: hidden;
+  background: white;
+}
+
+.pdf-embed {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.syllabus-text p {
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.syllabus-text .syllabus-title {
+  font-weight: 700;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: #1a3550;
+}
+
+.syllabus-text .syllabus-section {
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: #1a3550;
+}
+
+.syllabus-text .syllabus-intro {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.syllabus-text .syllabus-intro strong,
+.syllabus-text p strong {
+  font-weight: 700;
+}
+
+.syllabus-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #888;
+  font-size: 18px;
+}
+
+/* PDF Viewer - hidden */
+.pdf-viewer {
+  display: none;
+}
+
+.pdf-frame {
+  flex: 1;
+  width: 100%;
+  border: none;
+  background: white;
+}
+
+/* Scrollbar styling for syllabus */
+.syllabus-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.syllabus-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.syllabus-content::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.syllabus-content::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
